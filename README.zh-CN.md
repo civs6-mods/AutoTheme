@@ -1,6 +1,6 @@
 # 巨作一键主题化 / Great Works Auto Theming
 
-[English](README.md) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) · [详细规则](docs/BEHAVIOR.zh-CN.md)
+[English](README.md) · [GitHub 发布版](https://github.com/civs6-mods/AutoTheme/releases/latest) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) · [详细规则](docs/BEHAVIOR.zh-CN.md)
 
 在《文明 VI》中点击一次，整理自己已经拥有的巨作。保留已有主题，先尝试组合新主题，再改善其余藏品的存放位置。
 
@@ -37,7 +37,7 @@
 
 订阅工坊，在“额外内容 → 模组”启用“巨作一键主题化 / Great Works Auto Theming”。进入自己的回合，打开巨作窗口，点击“一键主题化”。联机前请所有玩家更新到相同版本，具体见[联机说明](docs/MULTIPLAYER.md)。
 
-手动安装：退出游戏，将本仓库的 `mod` 文件夹复制到游戏 `Mods` 目录，并命名为 `AutoTheme`。
+手动安装时，下载 [AutoTheme-0.3.1.zip](https://github.com/civs6-mods/AutoTheme/releases/download/v0.3.1/AutoTheme-0.3.1.zip)。退出游戏，解压后将里面的 `AutoTheme` 文件夹复制到《文明 VI》的 `Mods` 目录。安装后应能看到 `Mods/AutoTheme/AutoTheme.modinfo`。如果从源码安装，将仓库中的 `mod` 文件夹复制到同一位置并改名为 `AutoTheme`。
 
 巨作主题化是《文明 VI》本体已有机制，并非《风云变幻》或《和而不同》特有功能。AutoTheme 不依赖《和而不同》，按当前游戏中实际作品、建筑与槽位规则整理；也可与《和而不同》搭配使用。
 

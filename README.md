@@ -1,6 +1,6 @@
 # Great Works Auto Theming
 
-[简体中文](README.zh-CN.md) · **English** · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211)
+[简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/civs6-mods/AutoTheme/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211)
 
 Arrange the Great Works you already own with one click in Civilization VI. AutoTheme preserves existing themes, attempts new themed combinations first, and then improves supported placements for the remaining collection.
 
@@ -37,7 +37,7 @@ Names, descriptions, in-game controls and messages support Simplified Chinese an
 
 Subscribe on Steam and enable **Great Works Auto Theming** in Additional Content → Mods. During your turn, open Great Works and click Theme Great Works. For multiplayer, have all players update to the same version before starting or joining a game; see [multiplayer use](docs/MULTIPLAYER.md).
 
-For manual installation, exit the game and copy `mod/` into your Civilization VI `Mods` directory, naming the copied folder `AutoTheme`.
+For manual installation, download [AutoTheme-0.3.1.zip](https://github.com/civs6-mods/AutoTheme/releases/download/v0.3.1/AutoTheme-0.3.1.zip). Exit the game, extract the ZIP, and copy its `AutoTheme` folder into your Civilization VI `Mods` directory. The manifest should be at `Mods/AutoTheme/AutoTheme.modinfo`. If installing from a source checkout, copy `mod/` to the same destination.
 
 Great Work theming is part of base Civilization VI. AutoTheme does not require Harmony in Diversity; it uses the works, buildings and slot rules in the current game and can also be used alongside HD.
 
