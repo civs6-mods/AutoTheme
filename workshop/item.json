@@ -13,7 +13,7 @@
   "publication": {
     "date": "2026-12-04",
     "manifestVersion": 12,
-    "downloadHashVerified": false,
+    "downloadHashVerified": true,
     "descriptionLanguages": [
       "english",
       "schinese"
