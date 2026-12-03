@@ -2,7 +2,7 @@
   "id": "3840337211",
   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211",
   "title": "巨作一键主题化 / Great Works Auto Theming",
-  "version": "0.3.0-mp.3",
+  "version": "0.3.1",
   "visibility": "public",
   "multiplayer": "beta",
   "singlePlayer": true,
@@ -11,9 +11,9 @@
     "english": "Great Works Auto Theming"
   },
   "publication": {
-    "date": "2026-11-17",
-    "manifestVersion": 11,
-    "downloadHashVerified": true,
+    "date": "2026-12-04",
+    "manifestVersion": 12,
+    "downloadHashVerified": false,
     "descriptionLanguages": [
       "english",
       "schinese"

@@ -10,7 +10,9 @@
 
 ## 当前版本
 
-**0.3.0-mp.3 · 支持单机与联机（联机测试版）。**
+**0.3.1 · 支持单机与联机（联机测试版）。**
+
+克里斯蒂娜现在可以一键补满享受自动主题化的建筑和奇观。例如，美术馆可以收齐同一位艺术家的三件作品，牛津大学可以用两部著作组成主题。其他来源授予的原生自动主题能力也适用。
 
 联机玩家请使用相同版本，每位玩家只整理自己的藏品。使用方法见[联机说明](docs/MULTIPLAYER.md)。
 
@@ -50,7 +52,7 @@ python scripts/test.py
 python scripts/package.py
 ```
 
-`mod/` 为可安装源码，`tests/` 为离线回归，`workshop/` 为公开版的封面、双语介绍与实机截图。生成包位于 `dist/AutoTheme-0.3.0-mp.3.zip`。实现细节与测试记录见[详细规则](docs/BEHAVIOR.zh-CN.md)和[验证记录](docs/VERIFICATION.md)。
+`mod/` 为可安装源码，`tests/` 为离线回归，`workshop/` 为公开版的封面、双语介绍与实机截图。生成包位于 `dist/AutoTheme-0.3.1.zip`。实现细节与测试记录见[详细规则](docs/BEHAVIOR.zh-CN.md)和[验证记录](docs/VERIFICATION.md)。
 
 ## 参与开发与许可
 

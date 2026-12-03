@@ -38,6 +38,9 @@ function AT.Collect(playerID)
     playerID = playerID or Game.GetLocalPlayer();
     local player = Players[playerID];
     if not player then return snapshot; end
+    local culture = player.GetCulture and player:GetCulture();
+    -- The base UI compares a building index; Gathering Storm also queries by hash.
+    local autoBuilding = culture and culture.GetAutoThemedBuilding and culture:GetAutoThemedBuilding();
     local metadata = {};
     for row in GameInfo.Building_GreatWorks() do
         metadata[row.BuildingType] = metadata[row.BuildingType] or {};
@@ -50,9 +53,11 @@ function AT.Collect(playerID)
             if buildings:HasBuilding(definition.Index) then
                 local count = buildings:GetNumGreatWorkSlots(definition.Index);
                 if count and count > 0 then
+                    local autoTheme = definition.Index == autoBuilding or
+                        (culture and culture.IsAutoThemedEligible and culture:IsAutoThemedEligible(definition.Hash) == true);
                     local container = {key = city:GetID() .. ":" .. definition.Index, city = city:GetID(),
                         building = definition.Index, count = count, slots = {}, groups = {}, cityData = cityData,
-                        full = true, themeable = false, unlocked = not buildings:IsPillaged(definition.Index)};
+                        full = true, autoTheme = autoTheme == true, themeable = autoTheme == true, unlocked = not buildings:IsPillaged(definition.Index)};
                     for index = 0, count - 1 do
                         local slotDefinition = GameInfo.GreatWorkSlotTypes[buildings:GetGreatWorkSlotType(definition.Index, index)];
                         local slotType = slotDefinition and slotDefinition.GreatWorkSlotType;
@@ -105,8 +110,9 @@ function AT.Collect(playerID)
     return snapshot;
 end
 
-local function Compatible(group, work, rules)
-    if not rules then return true; end
+local function Compatible(group, work, container, slotGroup)
+    local rules = container.groups[slotGroup].rules;
+    if container.autoTheme or not rules then return true; end
     if Flag(rules.ThemingSameEras) and work.era == nil then return false; end
     if Flag(rules.ThemingUniquePerson) and (not work.person or work.person == "") then return false; end
     if Flag(rules.ThemingUniqueCivs) and (work.civilization == nil or work.civilization < 0) then return false; end
@@ -125,7 +131,7 @@ local function FindAssignment(container, snapshot, used, budget)
     for _, slot in ipairs(container.slots) do
         local work = snapshot.works[slot.work];
         if work and not work.movable then
-            if used[work.id] or not Compatible(groups[slot.group], work, container.groups[slot.group].rules) then return nil; end
+            if used[work.id] or not Compatible(groups[slot.group], work, container, slot.group) then return nil; end
             assignment[slot.key] = work.id; selected[work.id] = true;
             table.insert(groups[slot.group], work);
         elseif slot.work ~= -1 and not work then return nil;
@@ -141,11 +147,11 @@ local function FindAssignment(container, snapshot, used, budget)
         if nodes > 12000 or budget.nodes > 150000 then return false; end
         if position > #slots then return true; end
         local slot = slots[position];
-        local group, rules = groups[slot.group], container.groups[slot.group].rules;
+        local group = groups[slot.group];
         local pool = {};
         for _, work in pairs(snapshot.works) do
             if work.available and work.movable and not used[work.id] and not selected[work.id] and Fits(work, slot) and
-                (work.object ~= "GREATWORKOBJECT_ARTIFACT" or container.full) and Compatible(group, work, rules) then
+                (work.object ~= "GREATWORKOBJECT_ARTIFACT" or container.full) and Compatible(group, work, container, slot.group) then
                 pool[#pool + 1] = work;
             end
         end

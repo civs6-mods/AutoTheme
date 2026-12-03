@@ -10,7 +10,9 @@ Arrange the Great Works you already own with one click in Civilization VI. AutoT
 
 ## Current release
 
-**0.3.0-mp.3 · Single-player and multiplayer (beta).**
+**0.3.1 · Single-player and multiplayer (beta).**
+
+When playing as Kristina, one click can now fill buildings and wonders that theme automatically. An Art Museum can hold three works by the same artist, and Oxford University can theme with two works of Writing. This also applies to other abilities that grant automatic theming through the game.
 
 All players should use the same mod version for multiplayer. Each player arranges their own collection. See [multiplayer use](docs/MULTIPLAYER.md).
 
@@ -50,7 +52,7 @@ python scripts/test.py
 python scripts/package.py
 ```
 
-`mod/` contains installable Lua/XML; `tests/` contains offline regressions; `workshop/` contains the public release's cover, bilingual descriptions and gameplay images. The ZIP is written to `dist/AutoTheme-0.3.0-mp.3.zip`. See [detailed rules](docs/BEHAVIOR.zh-CN.md) and [verification records](docs/VERIFICATION.md) for implementation and testing details.
+`mod/` contains installable Lua/XML; `tests/` contains offline regressions; `workshop/` contains the public release's cover, bilingual descriptions and gameplay images. The ZIP is written to `dist/AutoTheme-0.3.1.zip`. See [detailed rules](docs/BEHAVIOR.zh-CN.md) and [verification records](docs/VERIFICATION.md) for implementation and testing details.
 
 ## Contributing & license
 

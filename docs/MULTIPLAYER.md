@@ -1,4 +1,4 @@
-# AutoTheme 0.3.0-mp.3 — 联机测试 / Multiplayer testing
+# AutoTheme 0.3.1 — 联机测试 / Multiplayer testing
 
 支持单机与联机，联机功能目前处于测试阶段；热座未启用。已通过代码审查与离线回归，双客户端实机同步仍待验证。
 

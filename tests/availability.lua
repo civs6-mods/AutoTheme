@@ -46,6 +46,8 @@ Events.GreatWorkMoved.fire();update(1);
 assert(disabled and status=='LOC_AT_BUILDINGS_PILLAGED' and tooltip:find(status,1,true));
 snapshot.containers[1].unlocked=true;planned=true;
 update(3);assert(not disabled and status=='LOC_AT_READY','repair must refresh even without an event');
+planned=false; snapshot.containers[1].autoTheme=true; update(3);
+assert(disabled,'native eligibility change must refresh the plan without a slot event');
 planned=false;snapshot={works={{available=true,movable=false,object='GREATWORKOBJECT_RELIGIOUS'}}};
 Events.GreatWorkMoved.fire();update(1);assert(disabled and status=='LOC_AT_ART_LOCKED');
 snapshot={works={{available=true,movable=false,object='GREATWORKOBJECT_ARTIFACT'}}};

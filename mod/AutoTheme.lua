@@ -20,7 +20,7 @@ local function SnapshotSignature(snapshot)
     local parts = {};
     for _, container in ipairs(snapshot.containers or {}) do
         parts[#parts + 1] = table.concat({tostring(container.key), tostring(container.unlocked),
-            tostring(container.themed), tostring(container.count)}, ":");
+            tostring(container.themed), tostring(container.autoTheme), tostring(container.count)}, ":");
         for _, slot in ipairs(container.slots or {}) do
             parts[#parts + 1] = tostring(slot.key) .. "=" .. tostring(slot.work);
         end
@@ -365,4 +365,4 @@ ContextPtr:SetShutdown(function()
     for _, event in pairs(availabilityEvents) do event.Remove(MarkAvailabilityDirty); end
 end);
 StartUpdates();
-print("[AutoTheme] UI loaded (0.3.0-mp.3 native toolbar)");
+print("[AutoTheme] UI loaded (0.3.1 native toolbar)");

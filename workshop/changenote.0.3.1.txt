@@ -1,0 +1,5 @@
+0.3.1
+
+修复瑞典等原生自动主题能力的巨作整理。符合条件的建筑和奇观现在会优先补满合法槽位。
+
+Fixed Great Work arrangement for native automatic theming abilities, including Kristina’s. Eligible buildings and wonders now fill compatible slots to complete a theme.

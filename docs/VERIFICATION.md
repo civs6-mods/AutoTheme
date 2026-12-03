@@ -1,3 +1,7 @@
+# 0.3.1 · Kristina in Gathering Storm
+
+In a single-player game, the toolbar handler issued two native moves. An Art Museum themed with three works by Michelangelo, and Oxford University themed with two works by Homer. The engine reported 18 Culture and 12 Tourism from the museum and 8 Culture and 8 Tourism from Oxford. A second run planned zero moves and preserved all five work IDs and slots. This test invoked the toolbar handler through FireTuner. Multiplayer coverage for this release used the simulated clients.
+
 # 0.3.0-mp.3 single-player live regression / 单机实机回归
 
 2026-11-17: All seven Steam-installed files match the manifest 11 / 0.3.0-mp.3 release hashes. Re-ran all offline suites successfully. Then loaded a separate copy of the 24-work demo save in a real Windows Steam single-player game (English UI, Gathering Storm / HD collection). Clicked the visible “Theme Great Works” button once: the engine confirmed three swaps, themed buildings increased from 1 to 5, and all 24 work IDs remained present. The three slots of the pre-existing themed building were unchanged. The toolbar reported “Done: 4 new themed buildings, 3 swaps”; closing and reopening the panel preserved that result, with further arrangement disabled because no better plan remained. No mod code or engine state was patched for this test. Read-only Lua snapshots and commands are retained in the local `regression/20261117/autotheme-sp-mp3` evidence folder.
