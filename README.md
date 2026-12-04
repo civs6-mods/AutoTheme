@@ -1,37 +1,26 @@
-# Great Works Auto Theming
+# Great Works Auto Theming · AutoTheme
 
-[简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/civs6-mods/AutoTheme/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211)
+[简体中文](README.zh-CN.md) · **English** · [Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) · [Download 0.3.1](https://github.com/civs6-mods/AutoTheme/releases/download/v0.3.1/AutoTheme-0.3.1.zip)
 
-Arrange the Great Works you already own with one click in Civilization VI. AutoTheme preserves existing themes, attempts new themed combinations first, and then improves supported placements for the remaining collection.
+**Spend less time swapping Great Works in Civilization VI.** Open the Great Works panel and click once: AutoTheme tries to form new themes, then arranges the rest of the collection you already own.
 
-[![Watch the gameplay demo](workshop/preview.png)](https://www.youtube.com/watch?v=miwl-MJ0upk)
+- **Keep existing themes** while looking for new themed combinations.
+- Arrange art, artifacts, relics, writing, music and corporation products across legal slots.
+- Follow progress in the panel; click Stop or close the window to stop arranging.
 
-[Watch the 28-second gameplay demo](https://www.youtube.com/watch?v=miwl-MJ0upk)
+**0.3.1 · Single-player and multiplayer (beta).** No Harmony in Diversity requirement. Controls support English and Simplified Chinese. For multiplayer, all players need the same mod version; each player arranges their own collection.
 
-## Current release
+> If AutoTheme saves you time arranging Great Works, a **⭐ Star** at the top right of this page is a simple way to support the open-source project. Thank you!
 
-**0.3.1 · Single-player and multiplayer (beta).**
+## See the difference
 
-When playing as Kristina, one click can now fill buildings and wonders that theme automatically. An Art Museum can hold three works by the same artist, and Oxford University can theme with two works of Writing. This also applies to other abilities that grant automatic theming through the game.
+In this gameplay demo, the **same 24 Great Works went from one themed building to five in three swaps**. The result depends on the works and legal slots in your game.
 
-All players should use the same mod version for multiplayer. Each player arranges their own collection. See [multiplayer use](docs/MULTIPLAYER.md).
+| Before · 1 themed building | After · 5 themed buildings |
+| --- | --- |
+| ![Before: 24 Great Works and one themed building](workshop/gallery/01-before.jpg) | ![After: the same 24 Great Works and five themed buildings](workshop/gallery/02-after.jpg) |
 
-- Scans actual works and slots across the Great Works panel, including art, artifacts, relics, writing, music, corporation products and standard mod-added types.
-- Uses native move requests one at a time and waits for the actual slot contents before continuing.
-- Respects existing themes, art cooldowns, archaeological transfer constraints and legal slot types.
-- Click Stop or close the panel to stop after the pending exchange. Completed exchanges are retained.
-
-In this gameplay demo, the same 24-work collection increased from one themed building to five in three swaps.
-
-### Before
-
-![Before: 24 Great Works, one themed building](workshop/gallery/01-before.jpg)
-
-### After
-
-![After: 24 Great Works, five themed buildings](workshop/gallery/02-after.jpg)
-
-Names, descriptions, in-game controls and messages support Simplified Chinese and English, following the game language.
+[Watch the 28-second gameplay demo on YouTube](https://www.youtube.com/watch?v=miwl-MJ0upk): manual rearrangement → one click → before and after.
 
 ## Installation & use
 
@@ -40,6 +29,20 @@ Subscribe on Steam and enable **Great Works Auto Theming** in Additional Content
 For manual installation, download [AutoTheme-0.3.1.zip](https://github.com/civs6-mods/AutoTheme/releases/download/v0.3.1/AutoTheme-0.3.1.zip). Exit the game, extract the ZIP, and copy its `AutoTheme` folder into your Civilization VI `Mods` directory. The manifest should be at `Mods/AutoTheme/AutoTheme.modinfo`. If installing from a source checkout, copy `mod/` to the same destination.
 
 Great Work theming is part of base Civilization VI. AutoTheme does not require Harmony in Diversity; it uses the works, buildings and slot rules in the current game and can also be used alongside HD.
+
+## Kristina and automatic theming
+
+When playing as Kristina, one click can now fill buildings and wonders that theme automatically. An Art Museum can hold three works by the same artist, and Oxford University can theme with two works of Writing. This also applies to other abilities that grant automatic theming through the game.
+
+<details>
+<summary>How arranging works</summary>
+
+AutoTheme respects existing themes, art cooldowns, archaeological transfer constraints and legal slot types. It uses native move requests one at a time and waits for the actual slot contents before continuing. Stopping waits for the pending exchange; completed exchanges are retained. Planning uses a bounded heuristic, so a globally optimal arrangement is not guaranteed. See [detailed rules](docs/BEHAVIOR.zh-CN.md) and [multiplayer use](docs/MULTIPLAYER.md).
+
+</details>
+
+<details>
+<summary>Development, verification and packaging</summary>
 
 ## Development
 
@@ -53,6 +56,8 @@ python scripts/package.py
 ```
 
 `mod/` contains installable Lua/XML; `tests/` contains offline regressions; `workshop/` contains the public release's cover, bilingual descriptions and gameplay images. The ZIP is written to `dist/AutoTheme-0.3.1.zip`. See [detailed rules](docs/BEHAVIOR.zh-CN.md) and [verification records](docs/VERIFICATION.md) for implementation and testing details.
+
+</details>
 
 ## Contributing & license
 
