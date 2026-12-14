@@ -1,5 +1,7 @@
 # 巨作一键主题化 · AutoTheme
 
+[![Steam 创意工坊当前订阅人数及公开评分](https://raw.githubusercontent.com/civs6-mods/.github/main/assets/workshop/AutoTheme.zh-CN.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) [![最新版本](https://img.shields.io/github/v/release/civs6-mods/AutoTheme?include_prereleases&sort=date&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=2563a1)](https://github.com/civs6-mods/AutoTheme/releases) [![GitHub 下载量](https://img.shields.io/github/downloads-pre/civs6-mods/AutoTheme/total?label=GitHub%20%E4%B8%8B%E8%BD%BD%E9%87%8F&color=08765f)](https://github.com/civs6-mods/AutoTheme/releases)
+
 [English](README.md) · **简体中文** · [Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) · [下载 0.3.1 安装包](https://github.com/civs6-mods/AutoTheme/releases/download/v0.3.1/AutoTheme-0.3.1.zip)
 
 **巨作一多，不用再挨个试着换。** 在《文明 VI》的巨作面板点击一次，先尝试组合新主题，再整理自己已有的其余藏品。
