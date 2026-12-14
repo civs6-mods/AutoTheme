@@ -1,5 +1,7 @@
 # Great Works Auto Theming · AutoTheme
 
+[![Current Steam Workshop subscribers and public rating](https://raw.githubusercontent.com/civs6-mods/.github/main/assets/workshop/AutoTheme.en.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) [![Latest release](https://img.shields.io/github/v/release/civs6-mods/AutoTheme?include_prereleases&sort=date&label=Latest%20release&color=2563a1)](https://github.com/civs6-mods/AutoTheme/releases) [![GitHub downloads](https://img.shields.io/github/downloads-pre/civs6-mods/AutoTheme/total?label=GitHub%20downloads&color=08765f)](https://github.com/civs6-mods/AutoTheme/releases)
+
 [简体中文](README.zh-CN.md) · **English** · [Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840337211) · [Download 0.3.1](https://github.com/civs6-mods/AutoTheme/releases/download/v0.3.1/AutoTheme-0.3.1.zip)
 
 **Spend less time swapping Great Works in Civilization VI.** Open the Great Works panel and click once: AutoTheme tries to form new themes, then arranges the rest of the collection you already own.
